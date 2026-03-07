@@ -2,7 +2,7 @@
 
 ## Hi! 👋
 
-I am a Full Stack Web Developer from Finland.
+I am a Full Stack Web Developer with over 6 years.
 
 ### About Me
 
